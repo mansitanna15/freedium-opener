@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Open in Freedium",
+  "version": "1.0",
+  "description": "Read paywalled Medium articles for free. Click the icon or right-click any Medium link to open it on Freedium.",
+  "permissions": ["activeTab", "contextMenus"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Open this article in Freedium"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
